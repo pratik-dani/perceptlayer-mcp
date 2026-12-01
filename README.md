@@ -4,8 +4,8 @@
 
 Live web data for AI agents. Google Search, Google Maps, Amazon, Zillow, Airbnb,
 Booking.com, Indeed, Walmart, eBay, Tripadvisor, Trustpilot, Glassdoor, Google Flights
-and 412 more websites as structured JSON, through one API key and three tools
-(480 websites, 2,782 endpoints).
+and hundreds more: structured JSON from 650+ websites (3,500+ endpoints) through one API
+key and three tools.
 
 This is a hosted (remote) MCP server. There is nothing to install: point your client
 at the URL.
@@ -27,8 +27,8 @@ it) or send `Authorization: Bearer sk_live_...`
 | `get_endpoint` | Lists one endpoint's parameters, with an example and its credit cost. | Free, no key |
 | `call_endpoint` | Runs an endpoint and returns its JSON. | The endpoint's credits |
 
-The agent searches the catalogue instead of loading 2,582 tool definitions into its
-context.
+The agent searches the catalogue instead of loading thousands of tool definitions into
+its context.
 
 ## Connect a client
 
@@ -58,18 +58,21 @@ live data.
 
 ## What you can get
 
+Sources per area on 1 December 2026 (694 websites, 3,811 endpoints):
+
 | Area | Sources |
 | --- | --- |
-| Real estate | 159 |
-| Marketplaces | 69 |
-| Social (additional terms) | 40 |
-| Cars | 39 |
+| Marketplaces | 256 |
+| Real estate | 161 |
+| Cars | 49 |
+| Travel | 46 |
+| Social (additional terms) | 42 |
 | Search | 30 |
-| Travel | 28 |
-| Jobs | 20 |
-| Reviews | 15 |
-| Apps | 13 |
-| Web and SEO | 12 |
+| Jobs | 30 |
+| Reviews | 29 |
+| Apps and media | 27 |
+| Web and SEO | 13 |
+| Finance | 11 |
 
 Full catalogue: [perceptlayer.com/apis](https://perceptlayer.com/apis).
 
