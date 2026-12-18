@@ -58,21 +58,21 @@ live data.
 
 ## What you can get
 
-Sources per area on 1 December 2026 (694 websites, 3,811 endpoints):
+Sources per area on 18 December 2026 (746 websites, 3,944 endpoints):
 
 | Area | Sources |
 | --- | --- |
-| Marketplaces | 256 |
+| Marketplaces | 257 |
 | Real estate | 161 |
 | Cars | 49 |
-| Travel | 46 |
-| Social (additional terms) | 42 |
-| Search | 30 |
+| Travel | 47 |
+| Apps and media | 47 |
+| Social (additional terms) | 43 |
+| Search | 36 |
+| Reviews | 32 |
 | Jobs | 30 |
-| Reviews | 29 |
-| Apps and media | 27 |
-| Web and SEO | 13 |
-| Finance | 11 |
+| Finance | 23 |
+| Web and SEO | 21 |
 
 Full catalogue: [perceptlayer.com/apis](https://perceptlayer.com/apis).
 
