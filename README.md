@@ -58,7 +58,7 @@ live data.
 
 ## What you can get
 
-Sources per area on 18 December 2026 (746 websites, 3,944 endpoints):
+Sources per area on 18 December 2026 (747 websites, 3,945 endpoints):
 
 | Area | Sources |
 | --- | --- |
@@ -72,7 +72,7 @@ Sources per area on 18 December 2026 (746 websites, 3,944 endpoints):
 | Reviews | 32 |
 | Jobs | 30 |
 | Finance | 23 |
-| Web and SEO | 21 |
+| Web and SEO | 22 |
 
 Full catalogue: [perceptlayer.com/apis](https://perceptlayer.com/apis).
 
