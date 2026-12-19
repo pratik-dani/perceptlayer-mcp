@@ -58,7 +58,7 @@ live data.
 
 ## What you can get
 
-Sources per area on 18 December 2026 (747 websites, 3,945 endpoints):
+Sources per area on 19 December 2026 (747 websites, 3,944 endpoints):
 
 | Area | Sources |
 | --- | --- |
