@@ -1,6 +1,8 @@
 <img src="logo.svg" alt="Perceptlayer" height="32">
 
 # Perceptlayer MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pratik-dani-perceptlayer-mcp-8ddb29f6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pratik-dani-perceptlayer-mcp-8ddb29f6)
+
 
 Live web data for AI agents. Google Search, Google Maps, Amazon, Zillow, Airbnb,
 Booking.com, Indeed, Walmart, eBay, Tripadvisor, Trustpilot, Glassdoor, Google Flights
