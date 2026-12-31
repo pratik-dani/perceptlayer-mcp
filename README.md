@@ -58,12 +58,12 @@ live data.
 
 ## What you can get
 
-Sources per area on 21 December 2026 (745 websites, 3,942 endpoints):
+Sources per area on 31 December 2026 (744 websites, 3,932 endpoints):
 
 | Area | Sources |
 | --- | --- |
 | Marketplaces | 255 |
-| Real estate | 161 |
+| Real estate | 160 |
 | Cars | 49 |
 | Travel | 47 |
 | Apps and media | 47 |
